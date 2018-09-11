@@ -25,3 +25,7 @@ Caleb Savage | [code](https://github.com/calebsavage/itp-data-art)
 Dominick Paul Chang | [blog](https://patchbae.github.io/Populations/)
 
 Alan Peng | [blog](https://medium.com/data-art-by-boys-on-hudson)
+
+Heng Tang | [blog](http://www.stardusteleven.com/2018/09/11/data-art-week-1/) | [code](https://github.com/Normandanny/Data-Art/tree/master/Week%201%20Assignment)
+
+Zahra Khosravi | [blog](https://wp.nyu.edu/zarakitp/auto-draft-12/)
