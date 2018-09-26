@@ -1,0 +1,34 @@
+[Hadar Ben-Tzur](https://wp.nyu.edu/hadarbt/2-self-portrait/)
+
+Michael Blum
+
+Dominick Chang
+
+Sam Chasan
+
+Caleb Cloitre-Ferguson
+
+[James Huang](http://www.jhjameshuang.com/blog/data-art/project1-self-portrait/)
+
+Shawn (Xiao) Ma
+
+[Zahra Khosravi](https://wp.nyu.edu/zarakitp/data-art/)
+
+[Meicheng Jia](https://meichengjiablog.wordpress.com/2018/09/25/data-selfportrait/)
+
+[Yu-Hao Ko](http://www.yuhaoko.com/2018/09/25/data-art-self-portrait/)
+
+Keerthana Pareddy
+
+Ilana Pecis Bonder
+
+[Alan (Wei-Luen) Peng](https://medium.com/data-art-by-boys-on-hudson/data-portrait-961df3711563)
+
+Ayal Rosenberg
+
+Heng Tang
+
+
+
+[Caleb Savage](https://github.com/calebsavage/itp-data-art/tree/master/section1/self-portrait)
+
