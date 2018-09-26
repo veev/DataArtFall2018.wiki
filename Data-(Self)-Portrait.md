@@ -4,7 +4,7 @@ Michael Blum
 
 Dominick Chang
 
-Sam Chasan
+[Sam Chasan](http://www.samuelchasan.com/data-art/2018/9/25/self-portrait-with-data)
 
 Caleb Cloitre-Ferguson
 
