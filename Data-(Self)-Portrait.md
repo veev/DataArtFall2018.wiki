@@ -6,11 +6,11 @@ Dominick Chang
 
 [Sam Chasan](http://www.samuelchasan.com/data-art/2018/9/25/self-portrait-with-data)
 
-Caleb Cloitre-Ferguson
+[Caleb Cloitre-Ferguson](http://www.blog.calebfergie.com/2018/09/25/waveform-mashup/)
 
 [James Huang](http://www.jhjameshuang.com/blog/data-art/project1-self-portrait/)
 
-Shawn (Xiao) Ma
+[Shawn (Xiao) Ma](https://shawnmasite.wordpress.com/2018/09/25/data-art-week-3/)
 
 [Zahra Khosravi](https://wp.nyu.edu/zarakitp/data-art/)
 
@@ -27,8 +27,6 @@ Ilana Pecis Bonder
 Ayal Rosenberg
 
 Heng Tang
-
-
 
 [Caleb Savage](https://github.com/calebsavage/itp-data-art/tree/master/section1/self-portrait)
 
