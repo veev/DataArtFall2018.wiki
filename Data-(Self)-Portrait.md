@@ -18,7 +18,7 @@
 
 [Yu-Hao Ko](http://www.yuhaoko.com/2018/09/25/data-art-self-portrait/)
 
-Keerthana Pareddy
+[Keerthana Pareddy](https://keerthanapareddy.wordpress.com/category/data-art/)
 
 Ilana Pecis Bonder
 
