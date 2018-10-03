@@ -1,8 +1,8 @@
 [Hadar Ben-Tzur](https://wp.nyu.edu/hadarbt/2-self-portrait/)
 
-Michael Blum
+[Michael Blum](https://keen-colden-233b6d.netlify.com/posts/self-portrait/)
 
-Dominick Chang
+[Dominick Chang](https://patchbae.github.io/Lighter-Self/)
 
 [Sam Chasan](http://www.samuelchasan.com/data-art/2018/9/25/self-portrait-with-data)
 
@@ -24,9 +24,9 @@ Ilana Pecis Bonder
 
 [Alan (Wei-Luen) Peng](https://medium.com/data-art-by-boys-on-hudson/data-portrait-961df3711563)
 
-Ayal Rosenberg
+[Ayal Rosenberg](http://www.ayalrosenberg.com/2018/10/02/data-selfportrait/)
 
-Heng Tang
+[Heng Tang](https://hengtang.me/self-portrait-app-usage)
 
 [Caleb Savage](https://github.com/calebsavage/itp-data-art/tree/master/section1/self-portrait)
 
