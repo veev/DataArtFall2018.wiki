@@ -3,3 +3,7 @@
 [Ayal Rosenberg](https://github.com/YoolTheFool/DataArt_Archive)
 
 [Hadar Ben-Tzur](https://github.com/Hbentzur/donald-barthelme-book)
+
+[James Huang](https://github.com/pondjames007/DataArt/tree/master/hw2_InaugurationAddress)
+
+[Heng Tang](https://hengtang.me/inauguration-address)
