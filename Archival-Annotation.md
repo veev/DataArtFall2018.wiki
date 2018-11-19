@@ -9,3 +9,5 @@
 [Heng Tang](https://hengtang.me/inauguration-address)
 
 [Dominick Chang](https://patchbae.github.io/Neruda's-Favorite-Words/)
+
+[Sam Chasan](http://www.samuelchasan.com/data-art/2018/10/23/archival-project)
