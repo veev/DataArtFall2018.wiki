@@ -8,6 +8,8 @@
 
 [Heng Tang](https://hengtang.me/inauguration-address)
 
+[Alan Peng](https://medium.com/data-art-by-boys-on-hudson/inaugural-address-423b8077614a)
+
 [Dominick Chang](https://patchbae.github.io/Neruda's-Favorite-Words/)
 
 [Sam Chasan](http://www.samuelchasan.com/data-art/2018/10/23/archival-project)
