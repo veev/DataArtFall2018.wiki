@@ -11,3 +11,5 @@
 [Dominick Chang](https://patchbae.github.io/Neruda's-Favorite-Words/)
 
 [Sam Chasan](http://www.samuelchasan.com/data-art/2018/10/23/archival-project)
+
+[Caleb Ferguson](http://sandbox.calebfergie.com:3007/) | [blog](http://www.blog.calebfergie.com/2018/10/31/the-color-of-music/)
