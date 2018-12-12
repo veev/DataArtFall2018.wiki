@@ -15,3 +15,8 @@
 [Sam Chasan](https://www.samuelchasan.com/data-art/2018/12/11/performing-data-on-the-internet)
 
 [Caleb Ferguson](http://www.blog.calebfergie.com/2018/12/11/spotify-data-despot/)
+
+Yu-Hao Ko
+
+Shawn Ma
+
