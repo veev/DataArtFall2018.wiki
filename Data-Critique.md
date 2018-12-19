@@ -10,13 +10,13 @@ Hadar Ben-Tzur
 
 James Huang | [presentation](https://drive.google.com/file/d/1Df7ucj0M8q8GwvkK82otWOPBRWZOWnNM/view)
 
-Shawn (Xiao) Ma
+[Shawn (Xiao) Ma](https://drive.google.com/open?id=1jUPVXBd-KYDagJK2ha640L1zskeDhm-n)
 
 [Zahra Khosravi](https://wp.nyu.edu/zarakitp/data-art/)
 
 [Meicheng Jia](https://meichengjiablog.wordpress.com/2018/12/11/data-art-final/)
 
-Yu-Hao Ko
+[Yu-Hao Ko](https://drive.google.com/open?id=1jUPVXBd-KYDagJK2ha640L1zskeDhm-n)
 
 [Keerthana Pareddy](https://docs.google.com/presentation/d/1oC_zknTL3iAPqzvJoroJZF1efSsMIyaiW_vYOljf_Wg/edit)
 
