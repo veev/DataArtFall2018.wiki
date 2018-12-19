@@ -18,7 +18,7 @@ Shawn (Xiao) Ma
 
 Yu-Hao Ko
 
-Keerthana Pareddy
+[Keerthana Pareddy](https://docs.google.com/presentation/d/1oC_zknTL3iAPqzvJoroJZF1efSsMIyaiW_vYOljf_Wg/edit)
 
 [Ilana Pecis Bonder](https://ilanabonder.github.io/behindthecloud/index.html#first)
 
