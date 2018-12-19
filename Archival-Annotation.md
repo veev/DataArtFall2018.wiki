@@ -28,4 +28,4 @@ Ilana Pecis Bonder
 
 [Heng Tang](https://hengtang.me/inauguration-address)
 
-Caleb Savage
+[Caleb Savage](https://github.com/calebsavage/itp-data-art/tree/master/section2)
