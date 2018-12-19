@@ -1,6 +1,6 @@
 Hadar Ben-Tzur
 
-Michael Blum
+[Michael Blum](https://blog.michaeljblum.com/posts/rippling-waves/)
 
 [Dominick Chang](https://patchbae.github.io/Face-Face/)
 
