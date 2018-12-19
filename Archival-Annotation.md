@@ -1,6 +1,6 @@
 [Hadar Ben-Tzur](https://github.com/Hbentzur/donald-barthelme-book)
 
-Michael Blum
+[Michael Blum](https://blog.michaeljblum.com/posts/proust-ml5/)
 
 [Dominick Chang](https://patchbae.github.io/Neruda's-Favorite-Words/)
 
