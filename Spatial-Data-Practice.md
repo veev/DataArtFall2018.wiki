@@ -20,7 +20,7 @@ Yu-Hao Ko
 
 [Keerthana Pareddy](http://www.samuelchasan.com/data-art/2018/12/6/dead-languages)
 
-Ilana Pecis Bonder
+[Ilana Pecis Bonder](http://www.bonder.tech/2018/11/19/mapping-the-unfindable-the-archipelago-of-disconnection/)
 
 [Alan Peng](https://medium.com/data-art-by-boys-on-hudson/our-maps-of-reality-f04425a9948a)
 
