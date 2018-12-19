@@ -1,6 +1,6 @@
 Hadar Ben-Tzur
 
-Michael Blum
+[Michael Blum](https://blog.michaeljblum.com/posts/data-art-final/)
 
 [Dominick Chang](https://patchbae.github.io/Face-Face_Realized/)
 
