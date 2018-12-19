@@ -28,4 +28,4 @@ Alan Peng | [presentation](https://drive.google.com/file/d/1Df7ucj0M8q8GwvkK82ot
 
 [Heng Tang](https://hengtang.me/data-accuracy-vs-privacy)
 
-[Caleb Savage](http://www.calebcalebcaleb.com/social-insecurity/)
+[Caleb Savage](https://github.com/calebsavage/itp-data-art/tree/master/section4)
