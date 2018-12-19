@@ -6,7 +6,7 @@ Hadar Ben-Tzur
 
 Sam Chasan
 
-Caleb Ferguson
+[Caleb Ferguson](http://www.blog.calebfergie.com/2018/11/20/invisible-crowds/)
 
 [James Huang](https://github.com/pondjames007/DataArt/tree/master/hw3_vehicleCollision)
 
