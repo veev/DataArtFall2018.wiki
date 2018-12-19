@@ -1,10 +1,10 @@
-Hadar Ben-Tzur
+[Hadar Ben-Tzur](http://www.samuelchasan.com/data-art/2018/12/6/dead-languages)
 
 [Michael Blum](https://blog.michaeljblum.com/posts/rippling-waves/)
 
 [Dominick Chang](https://patchbae.github.io/Face-Face/)
 
-Sam Chasan
+[Sam Chasan](http://www.samuelchasan.com/data-art/2018/12/6/dead-languages)
 
 [Caleb Ferguson](http://www.blog.calebfergie.com/2018/11/20/invisible-crowds/)
 
@@ -18,7 +18,7 @@ Meicheng Jia
 
 Yu-Hao Ko
 
-Keerthana Pareddy
+[Keerthana Pareddy](http://www.samuelchasan.com/data-art/2018/12/6/dead-languages)
 
 Ilana Pecis Bonder
 
